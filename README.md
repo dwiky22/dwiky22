@@ -18,3 +18,4 @@ Start with `cryptopulse-pro-app` for the live terminal, and `vaultdeal` for onch
 
 - 🌐 [cryptopulse-pro.vercel.app](https://cryptopulse-pro.vercel.app)
 - 𝕏 [@Dwii_Dwiky](https://x.com/Dwii_Dwiky)
+- 🔒 [vaultdeal-arc.vercel.app](https://vaultdeal-arc.vercel.app)

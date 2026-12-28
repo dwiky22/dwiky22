@@ -12,7 +12,7 @@
 
 ## Pinned work
 
-Start with `cryptopulse-pro-app` for the live terminal, and `genlayer-fact-checker` for agent tooling.
+Start with `cryptopulse-pro-app` for the live terminal, and `vaultdeal` for onchain escrow on Arc.
 
 ## Find me
 

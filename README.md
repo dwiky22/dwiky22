@@ -8,6 +8,7 @@
 - 📈 **[CryptoPulse Pro](https://cryptopulse-pro.vercel.app)** — live BTC / ETH / SOL direction-score terminal (−100 to +100) across horizons from 15 seconds to 24 hours, with measured accuracy per horizon.
 - 🤖 **GenLayer & testnet experiments** — agent-driven research tasks, fact-checking, and on-chain tooling.
 - 🌀 **ArcFlow** — building ArcFlow on Arc (`arcflow`).
+- 🔒 **[VaultDeal](https://vaultdeal-arc.vercel.app)** — onchain escrow for accounts & digital goods on Arc: USDC locked, released only when both sides confirm; account passwords delivered encrypted (ECDH P-256 + AES-GCM), only the buyer can reveal. ([repo](https://github.com/dwiky22/vaultdeal))
 
 ## Pinned work
 

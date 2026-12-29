@@ -1,6 +1,6 @@
 # Hi, I'm dwiky 👋
 
-**Web3 builder from Indonesia** — sibuk analisis, ngejar poin.
+**Web3 builder from Indonesia** — sibuk analisis, ngejar poin, nge-build.
 
 ## What I'm building
 
